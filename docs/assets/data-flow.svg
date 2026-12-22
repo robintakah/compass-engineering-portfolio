@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 346" role="img" aria-labelledby="title desc">
+<title id="title">Synthetic data engineering</title><desc id="desc">Invented input records pass schema and duplicate validation, then normalization, deterministic SHA-256 provenance, and output. Invalid records are rejected.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#63839c"/></marker></defs>
+<rect width="640" height="346" rx="18" fill="#f6f9fc"/>
+<path d="M304 60 H336" fill="none" stroke="#63839c" stroke-width="2.5"  marker-end="url(#arrow)"/>
+<path d="M476 96 V132" fill="none" stroke="#63839c" stroke-width="2.5"  marker-end="url(#arrow)"/>
+<path d="M336 168 H304" fill="none" stroke="#63839c" stroke-width="2.5"  marker-end="url(#arrow)"/>
+<path d="M164 204 V242" fill="none" stroke="#63839c" stroke-width="2.5"  marker-end="url(#arrow)"/>
+<path d="M616 60 H628 V278 H616" fill="none" stroke="#63839c" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<rect x="24" y="24" width="280" height="72" rx="12" fill="#102f48" stroke="#102f48" stroke-width="1.5"/>
+<text x="164.0" y="56.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">Invented inputs</text>
+<text x="164.0" y="78.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.8" fill="#d6e7ef">Fictional assets</text>
+<rect x="336" y="24" width="280" height="72" rx="12" fill="#fff" stroke="#b9cbd9" stroke-width="1.5"/>
+<text x="476.0" y="56.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#183950">Validate</text>
+<text x="476.0" y="78.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.8" fill="#4b657b">Schema · duplicate checks</text>
+<rect x="336" y="132" width="280" height="72" rx="12" fill="#fff" stroke="#b9cbd9" stroke-width="1.5"/>
+<text x="476.0" y="164.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#183950">Normalise</text>
+<text x="476.0" y="186.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.8" fill="#4b657b">Consistent fields</text>
+<rect x="24" y="132" width="280" height="72" rx="12" fill="#e1f4ef" stroke="#8dc9ba" stroke-width="1.5"/>
+<text x="164.0" y="164.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#124c48">Record provenance</text>
+<text x="164.0" y="186.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.8" fill="#2b6a63">Deterministic SHA-256</text>
+<rect x="24" y="242" width="280" height="72" rx="12" fill="#e1f4ef" stroke="#8dc9ba" stroke-width="1.5"/>
+<text x="164.0" y="274.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#124c48">Validated output</text>
+<text x="164.0" y="296.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.8" fill="#2b6a63">Traceable records</text>
+<rect x="336" y="242" width="280" height="72" rx="12" fill="#fef0e4" stroke="#e3bd99" stroke-width="1.5"/>
+<text x="476.0" y="274.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#6f4322">Reject invalid records</text>
+<text x="476.0" y="296.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.8" fill="#805834">Validation failure</text>
+</svg>

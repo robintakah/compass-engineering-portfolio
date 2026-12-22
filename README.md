@@ -5,6 +5,14 @@ A professional engineering portfolio accompanying COMPASS, a proprietary modular
 
 **The product is private.** This independent repository contains original, synthetic reference implementations and sanitised descriptions of recorded Career engineering work. It contains no private product code, database schemas, customer information, deployment identifiers or internal evidence links.
 
+[![Public portfolio verification](https://github.com/robintakah/compass-engineering-portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/robintakah/compass-engineering-portfolio/actions/workflows/ci.yml)
+
+**[Professional portfolio website](https://robintakah.github.io/compass-engineering-portfolio/)** · [Engineering case studies](docs/case-studies/README.md) · [Public sample code](demos/) · [Verified metrics and scope](docs/verification/metrics.md)
+
+## COMPASS product boundary
+
+![Conceptual COMPASS product boundary: Career is the first module; Opportunities is planned; the independent portfolio is separate.](docs/assets/product.svg)
+
 ## Engineering highlights
 The following Career release-candidate evidence was recorded in the 19 December 2026 internal assessment, not executed by this public repository:
 - **618 passing Jest tests across 32 suites** (offline Windows Sandbox candidate run).
@@ -14,6 +22,18 @@ The following Career release-candidate evidence was recorded in the 19 December 
 - **900 of 900 inventoried engineering evidence files restored and integrity verified**.
 
 See the [scoped metrics register](docs/verification/metrics.md) for dates, limitations and additional metrics. Frontend lint and production build passed; a frontend unit/E2E test total is not established. These are owner-held assessment records, not a public audit or a claim of complete product readiness.
+
+## Architecture diagrams
+
+These diagrams are original public illustrations, not proprietary implementation maps. Select a diagram to open the corresponding documentation.
+
+| Layered service architecture | Synthetic data flow |
+|---|---|
+| [![Reference service layers](docs/assets/layers.svg)](docs/architecture/layers.md) | [![Synthetic pipeline](docs/assets/data-flow.svg)](docs/architecture/data-flow.md) |
+| **Controlled delivery** | **Verified recovery** |
+| [![Controlled delivery flow](docs/assets/delivery.svg)](docs/architecture/delivery.md) | [![Recovery flow](docs/assets/recovery.svg)](docs/architecture/delivery.md) |
+
+The initial published public CI run passed **21/21 independent reference tests** (13 JavaScript, 8 Python). [Original CI evidence](https://github.com/robintakah/compass-engineering-portfolio/actions/runs/51056354295). These tests are separate from the Career figures.
 
 ## Explore
 | Area | Evidence |

@@ -19,3 +19,5 @@ jobs:
         run: node --test demos/backend/api.test.mjs demos/frontend/view.test.mjs
       - name: Python reference tests
         run: python3 -B -m unittest discover -s demos -p "test_*.py" -v
+      - name: Validate portfolio website and diagrams
+        run: python3 -B tools/verify_site.py
