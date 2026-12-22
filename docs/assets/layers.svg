@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" role="img" aria-labelledby="title desc">
+<title id="title">Layered reference architecture</title><desc id="desc">Synthetic dashboard calls an HTTP API with validation, demo token and role checks, an application service, repository and synthetic records. Tests target API and service behavior.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#63839c"/></marker></defs>
+<rect width="640" height="500" rx="18" fill="#f6f9fc"/>
+<path d="M201 96 V118" fill="none" stroke="#63839c" stroke-width="2.5"  marker-end="url(#arrow)"/>
+<path d="M201 190 V212" fill="none" stroke="#63839c" stroke-width="2.5"  marker-end="url(#arrow)"/>
+<path d="M201 284 V306" fill="none" stroke="#63839c" stroke-width="2.5"  marker-end="url(#arrow)"/>
+<path d="M201 378 V400" fill="none" stroke="#63839c" stroke-width="2.5"  marker-end="url(#arrow)"/>
+<path d="M412 210 H374" fill="none" stroke="#63839c" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<path d="M512 287 V342 H374" fill="none" stroke="#63839c" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<rect x="28" y="24" width="346" height="72" rx="12" fill="#102f48" stroke="#102f48" stroke-width="1.5"/>
+<text x="201.0" y="56.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">Browser dashboard</text>
+<text x="201.0" y="78.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.8" fill="#d6e7ef">Synthetic records only</text>
+<rect x="28" y="118" width="346" height="72" rx="12" fill="#fff" stroke="#b9cbd9" stroke-width="1.5"/>
+<text x="201.0" y="150.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#183950">HTTP API</text>
+<text x="201.0" y="172.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.8" fill="#4b657b">Contract · input validation</text>
+<rect x="28" y="212" width="346" height="72" rx="12" fill="#e1f4ef" stroke="#8dc9ba" stroke-width="1.5"/>
+<text x="201.0" y="244.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#124c48">Access controls</text>
+<text x="201.0" y="266.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.8" fill="#2b6a63">Demo token · role checks</text>
+<rect x="28" y="306" width="346" height="72" rx="12" fill="#fff" stroke="#b9cbd9" stroke-width="1.5"/>
+<text x="201.0" y="338.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#183950">Application service</text>
+<text x="201.0" y="360.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.8" fill="#4b657b">Bounded search · rules</text>
+<rect x="28" y="400" width="346" height="72" rx="12" fill="#fff" stroke="#b9cbd9" stroke-width="1.5"/>
+<text x="201.0" y="432.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#183950">Repository / records</text>
+<text x="201.0" y="454.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.8" fill="#4b657b">In-memory reference data</text>
+<rect x="412" y="175" width="200" height="112" rx="12" fill="#e1f4ef" stroke="#8dc9ba" stroke-width="1.5"/>
+<text x="512.0" y="227.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#124c48">Automated tests</text>
+<text x="512.0" y="249.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.8" fill="#2b6a63">API and service behavior</text>
+</svg>

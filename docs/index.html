@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Robin Takah — software engineering, solution architecture, data science and applied AI. Explore COMPASS engineering case studies, architectural diagrams, scoped evidence and independent code examples.">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' https://github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Robin Takah | COMPASS Engineering Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <nav class="wrap nav" aria-label="Main navigation">
+    <a class="brand" href="#main"><span class="monogram" aria-hidden="true">RT</span> Robin Takah</a>
+    <div class="navlinks"><a href="#architecture">Architecture</a><a href="#case-studies">Case studies</a><a href="#demos">Code samples</a><a href="#verification">Evidence</a><a href="#contact">Contact</a></div>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="intro-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Software engineering · Data science · Applied AI</p>
+        <h1 id="intro-title">Building secure, intelligent &amp; <span>maintainable software.</span></h1>
+        <p class="role">Robin Takah | Software Engineer &amp; Solution Architect</p>
+        <p class="intro">Explore the engineering behind COMPASS, a private modular product whose first module is Career, alongside independent code samples demonstrating practical design, quality and data engineering skills.</p>
+        <div class="actions"><a class="button primary" href="#case-studies">Explore engineering work</a><a class="button secondary" href="https://github.com/robintakah/compass-engineering-portfolio">View GitHub repository</a></div>
+      </div>
+      <figure class="hero-visual">
+        <p class="figure-head">COMPASS · Product boundary</p>
+        <img src="assets/product.svg" width="640" height="410" alt="Private COMPASS product contains Career, its first module, and planned Opportunities. The public portfolio is separate.">
+        <figcaption>Conceptual public illustration, not an internal implementation map.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <div class="metric-band" aria-label="Engineering evidence highlights">
+    <div class="wrap">
+      <div class="metric-grid">
+        <div class="metric"><strong>618/618</strong><span>Backend tests passed</span><small>Career release-candidate checkpoint</small></div>
+        <div class="metric"><strong>32/32</strong><span>Jest suites passed</span><small>Same scoped private run</small></div>
+        <div class="metric"><strong>21/21</strong><span>Public reference tests</span><small>Initial published portfolio CI; independent samples</small></div>
+        <div class="metric"><strong>900/900</strong><span>Evidence files restored</span><small>Inventoried scope, SHA-256 verified</small></div>
+      </div>
+      <p class="metric-note">Private figures reflect the 19 December 2026 assessment, not current live product results. Public reference tests are separate. <a href="#verification">See scope and evidence.</a></p>
+    </div>
+  </div>
+  <section aria-labelledby="capabilities-title">
+    <div class="wrap">
+      <div class="heading"><p class="eyebrow">Technical capabilities</p><h2 id="capabilities-title">From design to verified delivery</h2><p>Practical examples of how I approach architecture, development, data, security and engineering quality.</p></div>
+      <div class="grid three">
+        <article class="card"><h3>Backend engineering</h3><p>Layered API, service and repository design; request validation, bounded search and role-restricted operations.</p><a href="#layers">Explore the service architecture</a></article>
+        <article class="card"><h3>Frontend engineering</h3><p>Browser interfaces and client-side data projection. The recorded Career checkpoint includes a Next.js lint and production build pass.</p><a href="#web-demo">Explore the browser example</a></article>
+        <article class="card"><h3>Data engineering</h3><p>Schema validation, normalization, duplicate detection, deterministic provenance and an illustrative relational design.</p><a href="#data">Explore the data pipeline</a></article>
+        <article class="card"><h3>Applied AI &amp; evaluation</h3><p>Evidence-grounded structured-output validation, abstention and acceptance criteria through an offline evaluator.</p><a href="#ai-demo">Explore the evaluation example</a></article>
+        <article class="card"><h3>Security &amp; quality</h3><p>Authorization boundary tests, output allowlisting, scoped dependency audits and negative API validation.</p><a href="#verification">Explore quality evidence</a></article>
+        <article class="card"><h3>Release &amp; resilience</h3><p>CI, exact-commit release verification, controlled review and integrity-verified evidence restoration.</p><a href="#delivery">Explore delivery controls</a></article>
+      </div>
+    </div>
+  </section>
+  <section class="alt" id="architecture" aria-labelledby="architecture-title">
+    <div class="wrap">
+      <div class="heading"><p class="eyebrow">System design</p><h2 id="architecture-title">Architecture in pictures</h2><p>Original diagrams of public reference patterns and recorded engineering approaches. Each graphic links to the underlying documentation.</p></div>
+      <div class="grid two">
+        <article class="card arch-card" id="layers"><h3>Layered service architecture</h3><figure><a href="assets/layers.svg"><img src="assets/layers.svg" width="640" height="500" loading="lazy" alt="Browser dashboard flows into HTTP API, access controls, application service and repository. Tests cover API and service."></a><figcaption>Independent sample: dependency-free Node HTTP and fictional assets.</figcaption></figure><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/architecture/layers.md">Read architecture notes and trade-offs</a></article>
+        <article class="card arch-card" id="data"><h3>Data validation &amp; provenance</h3><figure><a href="assets/data-flow.svg"><img src="assets/data-flow.svg" width="640" height="346" loading="lazy" alt="Invented inputs are validated, normalized, hashed for provenance and returned. Invalid records are rejected."></a><figcaption>Fictional inventory; no recruitment records or proprietary scoring.</figcaption></figure><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/architecture/data-flow.md">Read data flow notes</a></article>
+        <article class="card arch-card" id="delivery"><h3>Controlled release delivery</h3><figure><a href="assets/delivery.svg"><img src="assets/delivery.svg" width="640" height="346" loading="lazy" alt="Pull request, CI checks, review, exact-commit release, smoke verification and release evidence."></a><figcaption>Recorded delivery approach; not a private deployment configuration.</figcaption></figure><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/architecture/delivery.md">Read delivery principles</a></article>
+        <article class="card arch-card"><h3>Integrity-verified recovery</h3><figure><a href="assets/recovery.svg"><img src="assets/recovery.svg" width="640" height="455" loading="lazy" alt="Inventory, manifest, separate copy, isolated restore, compare path size and hashes; verify matches or stop and investigate."></a><figcaption>Evidence files only; does not represent complete machine or database recovery.</figcaption></figure><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/resilience">Inspect recovery reference code</a></article>
+      </div>
+      <div class="boundary"><strong>Product boundary:</strong> COMPASS is private. Career is its first module. Future modules, including Opportunities, are planned. These public diagrams and code samples intentionally abstract the product and do not disclose its source, data or deployment configuration. <a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/architecture/adr-001.md">Read the architecture decision record</a>.</div>
+    </div>
+  </section>
+  <section id="case-studies" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="heading"><p class="eyebrow">Engineering case studies</p><h2 id="cases-title">Challenges, decisions and outcomes</h2><p>Sanitised accounts from the owner-held Career engineering assessment dated 19 December 2026. Each is scoped to the recorded work, not an independent public audit.</p></div>
+      <div class="grid two">
+        <article class="card case"><h3>Modular architecture &amp; API boundaries</h3><p>Separated API, service and repository responsibilities to make recruitment workflows easier to maintain and test.</p><div class="outcome"><p class="stat">Layered implementation evidence</p><p>Cross-module reuse is not established.</p></div><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/case-studies/README.md#1-modular-architecture-and-api-boundaries">View case study</a></article>
+        <article class="card case"><h3>Reproducible offline release verification</h3><p>Investigated a native runtime loading issue and qualified a repeatable offline release-candidate run with disposable test fixtures.</p><div class="outcome"><p class="stat">618 tests · 32 suites</p><p>Career backend passed; frontend lint and build passed in scope.</p></div><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/case-studies/README.md#2-reproducible-offline-release-verification">View case study</a></article>
+        <article class="card case"><h3>Software supply-chain remediation</h3><p>Controlled dependency updates and clean installs, then checked full and runtime-only lockfile audit scopes.</p><div class="outcome"><p class="stat">4 scopes · 0 reported findings</p><p>Checkpoint-specific, not a security certification.</p></div><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/case-studies/README.md#3-software-supply-chain-remediation">View case study</a></article>
+        <article class="card case"><h3>API contract assurance</h3><p>Compared default and custom verifier configurations and validated negative cases against the recorded contract.</p><div class="outcome"><p class="stat">10 operations · 6 negative checks</p><p>Two equivalence scenarios recorded.</p></div><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/case-studies/README.md#4-api-contract-assurance">View case study</a></article>
+        <article class="card case"><h3>Controlled release delivery</h3><p>Matched the deployed revision to tested evidence and performed scoped release smoke checks.</p><div class="outcome"><p class="stat">2 HTTP 200 smoke checks</p><p>Career API status/version only; not an ecosystem launch.</p></div><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/case-studies/README.md#5-controlled-release-delivery">View case study</a></article>
+        <article class="card case"><h3>Engineering evidence resilience</h3><p>Inventoried evidence files and checked restoration using path, size and content hashes in a separate location.</p><div class="outcome"><p class="stat">900/900 files verified</p><p>Scoped engineering evidence recovery.</p></div><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/case-studies/README.md#6-engineering-evidence-resilience">View case study</a></article>
+        <article class="card case"><h3>Documentation quality &amp; traceability</h3><p>Reviewed engineering documentation for link integrity, references and limitations.</p><div class="outcome"><p class="stat">28 docs · 5 link repairs · 12 references</p><p>Recorded draft review; final acceptance not established.</p></div><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/case-studies/README.md#7-documentation-quality-and-traceability">View case study</a></article>
+        <article class="card case"><h3>Structured AI engineering workflow</h3><p>Used domain-specific instructions, knowledge integration and acceptance checks to support engineering work.</p><div class="outcome"><p class="stat">Structured evaluation approach</p><p>Not a production model, RAG system or accuracy claim.</p></div><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/case-studies/README.md#8-structured-ai-engineering-workflow">View case study</a></article>
+      </div>
+    </div>
+  </section>
+  <section class="alt" id="demos" aria-labelledby="demos-title">
+    <div class="wrap">
+      <div class="heading"><p class="eyebrow">Sample implementations</p><h2 id="demos-title">Inspect the code. Run the tests.</h2><p>Six independent public examples, built with synthetic records and no credentials or production service access.</p></div>
+      <div class="grid three demos-grid">
+        <article class="card"><span class="label">JavaScript · Node HTTP</span><h3>Backend API</h3><p>Signed demo tokens, role checks, bounded deterministic search, input validation and field allowlisting.</p><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/backend">Source code &amp; API contract</a></article>
+        <article class="card" id="web-demo"><span class="label">HTML · CSS · JavaScript</span><h3>Browser dashboard</h3><p>Local synthetic asset search and creation with Viewer and Editor role scenarios. Run with the backend; no public server is deployed.</p><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/frontend">Source &amp; local run guide</a></article>
+        <article class="card"><span class="label">Python</span><h3>Data ingestion</h3><p>Validation, duplicate checks, normalization and content-hash provenance for fictional asset records.</p><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/data">Pipeline &amp; tests</a></article>
+        <article class="card"><span class="label">PostgreSQL · SQL</span><h3>Relational design</h3><p>Independent illustrative schema with basic constraints. This SQL example is not executed by the CI tests.</p><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/database">Example schema</a></article>
+        <article class="card" id="ai-demo"><span class="label">Python · Evaluation</span><h3>AI output evaluation</h3><p>Offline structure and evidence validation, including abstention and invalid evidence cases. No external model or API is called.</p><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/ai">Evaluator &amp; tests</a></article>
+        <article class="card"><span class="label">Python · SHA-256</span><h3>Recovery verification</h3><p>Restore fictional files, verify the manifest and detect tampering.</p><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/resilience">Recovery example</a></article>
+      </div>
+      <figure class="demo-screenshot"><img src="assets/demo-dashboard.png" alt="Actual local synthetic asset explorer dashboard with fictional records and demo role selection" loading="lazy"><figcaption>Actual local reference dashboard captured using fictional data. This is independent sample code, not the private COMPASS Career interface or a hosted product demo.</figcaption></figure>
+      <div class="code-box"><div><h3>Reproduce the public examples</h3><p>Clone the public repository, then run from its root using Node.js 22+ and Python 3.11+. Open <code>http://127.0.0.1:8080</code> after starting the local server; stop with Ctrl+C.</p><p><a href="https://github.com/robintakah/compass-engineering-portfolio#reproduce-the-examples">Full instructions on GitHub</a>.</p></div><pre><code>node --test demos/backend/api.test.mjs demos/frontend/view.test.mjs
+python -B -m unittest discover -s demos -p "test_*.py" -v
+node demos/backend/server.mjs</code></pre></div>
+    </div>
+  </section>
+  <section id="verification" aria-labelledby="verification-title">
+    <div class="wrap">
+      <div class="heading"><p class="eyebrow">Engineering evidence</p><h2 id="verification-title">Quality, scope and reproducibility</h2><p>Recorded Career outcomes and public sample verification are deliberately kept separate.</p></div>
+      <div class="table-wrap"><table class="evidence-table"><thead><tr><th scope="col">Career checkpoint</th><th scope="col">Recorded result</th><th scope="col">Qualification</th></tr></thead><tbody>
+        <tr><td>Backend tests / suites</td><td>618/618 · 32/32</td><td>Patched offline release candidate; Windows Sandbox.</td></tr>
+        <tr><td>Frontend verification</td><td>Lint + build passed</td><td>No verified frontend unit or E2E test count.</td></tr>
+        <tr><td>Dependency audits</td><td>4 scopes · 0 findings</td><td>Full/runtime-only scopes at the checkpoint.</td></tr>
+        <tr><td>Contract checks</td><td>10 operations · 6/6 negative checks</td><td>Recorded specification and candidate validation; 2 equivalence scenarios.</td></tr>
+        <tr><td>Offline install</td><td>402 backend · 363 frontend packages</td><td>Tested lockfiles; lifecycle scripts disabled.</td></tr>
+        <tr><td>Release verification</td><td>2 HTTP 200</td><td>Exact-commit API status/version smoke verification.</td></tr>
+        <tr><td>Evidence recovery</td><td>900/900</td><td>Inventoried paths, sizes and SHA-256 digests.</td></tr>
+        <tr><td>Runtime backup comparison</td><td>1,176 matching files</td><td>Separate source comparison, not the recovery inventory.</td></tr>
+        <tr><td>Documentation draft</td><td>28 docs · 5 repairs · 12 references</td><td>Final draft acceptance not established.</td></tr>
+      </tbody></table></div>
+      <div class="boundary"><strong>Public repository:</strong> the initial published CI run passed <strong>13 JavaScript and 8 Python tests</strong> (21 total). Those tests cover the independent samples, including frontend projection helpers (not browser E2E). They are not additional Career tests. <a href="https://github.com/robintakah/compass-engineering-portfolio/actions/runs/51056354295">Inspect the original CI run</a>.</div>
+      <div class="ci"><a href="https://github.com/robintakah/compass-engineering-portfolio/actions/workflows/ci.yml"><img src="https://github.com/robintakah/compass-engineering-portfolio/actions/workflows/ci.yml/badge.svg?branch=main" alt="Current main branch public portfolio CI status"></a><a href="https://github.com/robintakah/compass-engineering-portfolio/actions">Latest CI runs</a></div>
+      <div class="evidence-links"><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/verification/metrics.md">Full metrics register</a><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/verification/release-checklist.md">Release checklist</a><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/SECURITY.md">Security policy</a></div>
+      <p class="metric-note">The private assessment was incomplete overall. No product-wide security, uptime, production model accuracy, commercial impact or ecosystem-scale performance claims are made.</p>
+    </div>
+  </section>
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap"><h2 id="contact-title">Let's connect.</h2><p>Open to international and remote opportunities across software engineering, data engineering, data science and applied AI.</p>
+      <div class="actions"><a class="button primary" href="https://www.linkedin.com/in/robin-takah-tech/">Connect on LinkedIn</a><a class="button secondary" href="https://github.com/robintakah">Explore my GitHub</a></div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap footer-row"><span>Robin Takah · COMPASS Engineering Portfolio</span><a href="https://github.com/robintakah/compass-engineering-portfolio">Public source &amp; documentation</a></div></footer>
+</body>
+</html>
