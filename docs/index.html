@@ -15,7 +15,7 @@
 <header class="topbar">
   <nav class="wrap nav" aria-label="Main navigation">
     <a class="brand" href="#main"><span class="monogram" aria-hidden="true">RT</span> Robin Takah</a>
-    <div class="navlinks"><a href="#architecture">Architecture</a><a href="#case-studies">Case studies</a><a href="#demos">Code samples</a><a href="#verification">Evidence</a><a href="#contact">Contact</a></div>
+    <div class="navlinks"><a href="#architecture">Architecture</a><a href="#case-studies">Case studies</a><a href="demo/index.html">Live demo</a><a href="#demos">Code samples</a><a href="#verification">Evidence</a><a href="#contact">Contact</a></div>
   </nav>
 </header>
 <main id="main">
@@ -26,7 +26,7 @@
         <h1 id="intro-title">Building secure, intelligent &amp; <span>maintainable software.</span></h1>
         <p class="role">Robin Takah | Software Engineer &amp; Solution Architect</p>
         <p class="intro">Explore the engineering behind COMPASS, a private modular product whose first module is Career, alongside independent code samples demonstrating practical design, quality and data engineering skills.</p>
-        <div class="actions"><a class="button primary" href="#case-studies">Explore engineering work</a><a class="button secondary" href="https://github.com/robintakah/compass-engineering-portfolio">View GitHub repository</a></div>
+        <div class="actions"><a class="button primary" href="demo/index.html">Try the interactive demo</a><a class="button secondary" href="#case-studies">Explore engineering work</a><a class="button secondary" href="https://github.com/robintakah/compass-engineering-portfolio">View GitHub repository</a></div>
       </div>
       <figure class="hero-visual">
         <p class="figure-head">COMPASS · Product boundary</p>
@@ -88,18 +88,19 @@
   </section>
   <section class="alt" id="demos" aria-labelledby="demos-title">
     <div class="wrap">
-      <div class="heading"><p class="eyebrow">Sample implementations</p><h2 id="demos-title">Inspect the code. Run the tests.</h2><p>Six independent public examples, built with synthetic records and no credentials or production service access.</p></div>
+      <div class="heading"><p class="eyebrow">Sample implementations</p><h2 id="demos-title">Inspect the code. Run the tests.</h2><p>Six independent public examples, built with synthetic records and no credentials or production service access. Try the browser-only interactive demonstration directly, or inspect the separate runnable Node API.</p></div>
       <div class="grid three demos-grid">
         <article class="card"><span class="label">JavaScript · Node HTTP</span><h3>Backend API</h3><p>Signed demo tokens, role checks, bounded deterministic search, input validation and field allowlisting.</p><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/backend">Source code &amp; API contract</a></article>
-        <article class="card" id="web-demo"><span class="label">HTML · CSS · JavaScript</span><h3>Browser dashboard</h3><p>Local synthetic asset search and creation with Viewer and Editor role scenarios. Run with the backend; no public server is deployed.</p><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/frontend">Source &amp; local run guide</a></article>
+        <article class="card" id="web-demo"><span class="label">HTML · CSS · JavaScript</span><h3>Interactive browser dashboard</h3><p>Explore fictional assets with search, filtering, sorting, pagination and simulated Viewer/Editor behavior. No installation or backend required.</p><a href="demo/index.html">Launch interactive demo</a><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/frontend">Separate original local dashboard source</a></article>
         <article class="card"><span class="label">Python</span><h3>Data ingestion</h3><p>Validation, duplicate checks, normalization and content-hash provenance for fictional asset records.</p><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/data">Pipeline &amp; tests</a></article>
         <article class="card"><span class="label">PostgreSQL · SQL</span><h3>Relational design</h3><p>Independent illustrative schema with basic constraints. This SQL example is not executed by the CI tests.</p><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/database">Example schema</a></article>
         <article class="card" id="ai-demo"><span class="label">Python · Evaluation</span><h3>AI output evaluation</h3><p>Offline structure and evidence validation, including abstention and invalid evidence cases. No external model or API is called.</p><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/ai">Evaluator &amp; tests</a></article>
         <article class="card"><span class="label">Python · SHA-256</span><h3>Recovery verification</h3><p>Restore fictional files, verify the manifest and detect tampering.</p><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/resilience">Recovery example</a></article>
       </div>
       <figure class="demo-screenshot"><img src="assets/demo-dashboard.png" alt="Actual local synthetic asset explorer dashboard with fictional records and demo role selection" loading="lazy"><figcaption>Actual local reference dashboard captured using fictional data. This is independent sample code, not the private COMPASS Career interface or a hosted product demo.</figcaption></figure>
-      <div class="code-box"><div><h3>Reproduce the public examples</h3><p>Clone the public repository, then run from its root using Node.js 22+ and Python 3.11+. Open <code>http://127.0.0.1:8080</code> after starting the local server; stop with Ctrl+C.</p><p><a href="https://github.com/robintakah/compass-engineering-portfolio#reproduce-the-examples">Full instructions on GitHub</a>.</p></div><pre><code>node --test demos/backend/api.test.mjs demos/frontend/view.test.mjs
+      <div class="code-box"><div><h3>Reproduce the public examples</h3><p>No installation is needed for the <a href="demo/index.html">hosted browser-only demo</a>. For technical reviewers who wish to run the separate Node API, clone the public repository, use Node.js 22+ and Python 3.11+, and run these commands at its root. The loopback address <code>http://127.0.0.1:8080</code> works only on the reviewer’s computer with the local server running; stop with Ctrl+C.</p><p><a href="https://github.com/robintakah/compass-engineering-portfolio#reproduce-the-examples">Full instructions on GitHub</a>.</p></div><pre><code>node --test demos/backend/api.test.mjs demos/frontend/view.test.mjs
 python -B -m unittest discover -s demos -p "test_*.py" -v
+node --test tools/demo.test.mjs
 node demos/backend/server.mjs</code></pre></div>
     </div>
   </section>
@@ -117,7 +118,7 @@ node demos/backend/server.mjs</code></pre></div>
         <tr><td>Runtime backup comparison</td><td>1,176 matching files</td><td>Separate source comparison, not the recovery inventory.</td></tr>
         <tr><td>Documentation draft</td><td>28 docs · 5 repairs · 12 references</td><td>Final draft acceptance not established.</td></tr>
       </tbody></table></div>
-      <div class="boundary"><strong>Public repository:</strong> the initial published CI run passed <strong>13 JavaScript and 8 Python tests</strong> (21 total). Those tests cover the independent samples, including frontend projection helpers (not browser E2E). They are not additional Career tests. <a href="https://github.com/robintakah/compass-engineering-portfolio/actions/runs/51056354295">Inspect the original CI run</a>.</div>
+      <div class="boundary"><strong>Public repository:</strong> the initial published CI run passed <strong>13 JavaScript and 8 Python tests</strong> (21 total). Those tests cover the independent samples, including frontend projection helpers (not browser E2E). They are not additional Career tests. <a href="https://github.com/robintakah/compass-engineering-portfolio/actions/runs/51056354295">Inspect the original CI run</a>. The browser-only demo adds 15 independent model tests (not browser E2E or real authentication tests). <a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/tools/demo.test.mjs">Inspect those tests</a>.</div>
       <div class="ci"><a href="https://github.com/robintakah/compass-engineering-portfolio/actions/workflows/ci.yml"><img src="https://github.com/robintakah/compass-engineering-portfolio/actions/workflows/ci.yml/badge.svg?branch=main" alt="Current main branch public portfolio CI status"></a><a href="https://github.com/robintakah/compass-engineering-portfolio/actions">Latest CI runs</a></div>
       <div class="evidence-links"><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/verification/metrics.md">Full metrics register</a><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/verification/release-checklist.md">Release checklist</a><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/SECURITY.md">Security policy</a></div>
       <p class="metric-note">The private assessment was incomplete overall. No product-wide security, uptime, production model accuracy, commercial impact or ecosystem-scale performance claims are made.</p>
