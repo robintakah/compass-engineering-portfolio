@@ -4,4 +4,6 @@ This intentionally dependency-free Node HTTP example demonstrates role-restricte
 node --test demos/backend/api.test.mjs
 node demos/backend/server.mjs
 ```
-Browse the local-only dashboard at http://127.0.0.1:8080. See the adjacent OpenAPI file for the example contract.
+Browse the local-only dashboard at `http://127.0.0.1:8080`. See the adjacent OpenAPI file for the example contract.
+
+Prefer not to run a local server? Try the [public browser-only synthetic demo](https://robintakah.github.io/compass-engineering-portfolio/demo/). Its role selection is a simulation, not real API authentication or a hosted Node backend.

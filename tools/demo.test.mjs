@@ -1,0 +1,18 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {seedRecords,findAssets,createAsset} from "../docs/demo/model.js";
+test("fresh seed is independent and contains 12 fictional records",()=>{let a=seedRecords();assert.equal(a.length,12);a[0].name="changed";assert.notEqual(seedRecords()[0].name,"changed");});
+test("search by name is case insensitive and trimmed",()=>{const result=findAssets(seedRecords(),{query:"  GUIDE  "});assert.equal(result.total,3);assert.ok(result.items.every(x=>x.name.toLowerCase().includes("guide")));});
+test("search by exact sample ID",()=>assert.deepEqual(findAssets(seedRecords(),{query:"A-02"}).items.map(x=>x.id),["A-02"]));
+test("category filter and search compose",()=>{let x=findAssets(seedRecords(),{category:"book",query:"guide"});assert.equal(x.total,3);assert.ok(x.items.every(r=>r.category==="book"));});
+test("deterministic ID ordering and pagination",()=>{let x=findAssets(seedRecords(),{sort:"id-asc",page:2});assert.equal(x.pages,3);assert.deepEqual(x.items.map(r=>r.id),["A-06","A-07","A-08","A-09","A-10"]);});
+test("name descending is deterministic",()=>{let a=findAssets(seedRecords(),{sort:"name-desc",limit:25}).items.map(x=>x.name.toLowerCase());assert.deepEqual(a,[...a].sort().reverse());});
+test("empty results preserve valid page",()=>assert.deepEqual(findAssets(seedRecords(),{query:"not-in-fixture",page:2}),{total:0,page:1,pages:1,items:[]}));
+test("invalid options rejected",()=>{for (const options of [{page:0},{limit:26},{query:"a".repeat(81)},{category:"private"},{sort:"invalid"}])assert.throws(()=>findAssets(seedRecords(),options),/Invalid search/);});
+test("projection never emits additional fields",()=>{let r=[{id:"A-01",name:"Sample",category:"book",privateNote:"synthetic"}];assert.deepEqual(Object.keys(findAssets(r).items[0]),["id","name","category"]);});
+test("viewer simulation rejects write without mutation",()=>{let r=seedRecords();assert.throws(()=>createAsset(r,"viewer",{id:"A-13",name:"Fictional asset",category:"book"}),/Viewer simulation/);assert.equal(r.length,12);});
+test("editor simulation creates valid record immutably",()=>{let r=seedRecords(),next=createAsset(r,"editor",{id:"A-13",name:" Fictional asset ",category:"tool"});assert.equal(r.length,12);assert.equal(next.length,13);assert.deepEqual(next.at(-1),{id:"A-13",name:"Fictional asset",category:"tool"});});
+test("duplicate asset ID rejected",()=>assert.throws(()=>createAsset(seedRecords(),"editor",{id:"A-01",name:"Fictional duplicate",category:"book"}),/Duplicate/));
+test("invalid IDs, blank names, unexpected categories or fields rejected",()=>{for(const b of [{id:"BAD",name:"Sample",category:"book"},{id:"A-13",name:" ",category:"book"},{id:"A-13",name:"Sample",category:"other"},{id:"A-13",name:"Sample",category:"book",extra:1}])assert.throws(()=>createAsset(seedRecords(),"editor",b),/Use an ID/);});
+test("unknown roles rejected",()=>assert.throws(()=>createAsset(seedRecords(),"admin",{id:"A-13",name:"Sample",category:"book"}),/Invalid demo role/));
+test("bounded session inventory limit",()=>assert.throws(()=>createAsset(Array.from({length:100},(_,i)=>({id:"A-"+(100+i),name:"Sample",category:"tool"})),"editor",{id:"A-999",name:"Sample",category:"book"}),/Demo limit/));

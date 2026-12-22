@@ -7,7 +7,7 @@ A professional engineering portfolio accompanying COMPASS, a proprietary modular
 
 [![Public portfolio verification](https://github.com/robintakah/compass-engineering-portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/robintakah/compass-engineering-portfolio/actions/workflows/ci.yml)
 
-**[Professional portfolio website](https://robintakah.github.io/compass-engineering-portfolio/)** · [Engineering case studies](docs/case-studies/README.md) · [Public sample code](demos/) · [Verified metrics and scope](docs/verification/metrics.md)
+**[Professional portfolio website](https://robintakah.github.io/compass-engineering-portfolio/)** · **[Try the interactive browser demo](https://robintakah.github.io/compass-engineering-portfolio/demo/)** · [Engineering case studies](docs/case-studies/README.md) · [Public sample code](demos/) · [Verified metrics and scope](docs/verification/metrics.md)
 
 ## COMPASS product boundary
 
@@ -47,16 +47,21 @@ The initial published public CI run passed **21/21 independent reference tests**
 | Resilience | [Synthetic backup and recovery verification](demos/resilience/README.md) |
 | Quality and security | [Verification instructions](docs/verification/README.md), [release controls](docs/verification/release-checklist.md), [security policy](SECURITY.md) |
 
+## Interactive demo (no installation required)
+
+[Launch the live synthetic asset explorer](https://robintakah.github.io/compass-engineering-portfolio/demo/). Search by name or ID, filter, sort, paginate, simulate Viewer/Editor behavior and create fictional assets. This browser-only demonstration uses no real authentication, backend, persistence or private product code. Its 15 additional model tests are in [tools/demo.test.mjs](tools/demo.test.mjs).
+
 ## Reproduce the examples
 Prerequisites: Node.js 22 or later and Python 3.11 or later. No npm/pip installation or credentials required.
 
 ```sh
 node --test demos/backend/api.test.mjs demos/frontend/view.test.mjs
 python -B -m unittest discover -s demos -p "test_*.py" -v
+node --test tools/demo.test.mjs
 node demos/backend/server.mjs
 ```
 
-Visit http://127.0.0.1:8080 for the synthetic dashboard. Stop the server with Ctrl+C. It is deliberately local-only and not a production identity service.
+After starting the separate Node API, paste `http://127.0.0.1:8080` into your own browser. This loopback address is a local development endpoint, not a public link. Stop the server with Ctrl+C. It is deliberately local-only and not a production identity service. For a browser-only example without installation, use the [public interactive demo](https://robintakah.github.io/compass-engineering-portfolio/demo/).
 
 CI runs these same tests on pushes and pull requests. Public reference tests are separate from the historical Career metrics.
 

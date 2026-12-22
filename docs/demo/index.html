@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive public synthetic inventory example by Robin Takah. Search, filters, pagination and simulated role behavior.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Interactive asset explorer | Robin Takah</title>
+  <link rel="stylesheet" href="demo.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap bar"><a class="brand" href="../index.html">Robin Takah <span>Engineering portfolio</span></a><nav aria-label="Demo navigation"><a href="../index.html#demos">Portfolio examples</a><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/docs/demo">Demo source</a></nav></div></header>
+<main class="wrap">
+  <div class="intro"><p class="kicker">Interactive reference implementation</p><h1>Synthetic asset explorer</h1><p>Explore search, filters, sorting, pagination and a simulated role boundary. This is a separate browser-only example using fictional records, not the private COMPASS product.</p></div>
+  <div class="notice"><strong>Simulation only.</strong> Roles are selected locally and are not authentication or a security boundary. Data is held in memory, never sent to a backend, and reset on reload. Do not enter real or personal data.</div>
+  <noscript><p class="notice">Enable JavaScript to run this browser-only example.</p></noscript>
+  <div class="stats" aria-label="Demo inventory summary">
+    <article><span>Total assets</span><strong id="total">—</strong></article>
+    <article><span>Matching records</span><strong id="matches">—</strong></article>
+    <article><span>Current simulated role</span><strong id="role-label">Viewer</strong></article>
+  </div>
+  <div class="workbench">
+    <section class="panel inventory" aria-labelledby="inventory-title">
+      <div class="panel-heading"><div><h2 id="inventory-title">Asset inventory</h2><p>Search a name or ID, filter by category, and change ordering.</p></div><button id="clear" type="button" class="outline">Clear filters</button></div>
+      <div class="filters">
+        <label for="query">Search<input id="query" maxlength="80" type="search" placeholder="e.g. guide or A-01" autocomplete="off"></label>
+        <label for="category">Category<select id="category"><option value="all">All categories</option><option value="book">Book</option><option value="tool">Tool</option></select></label>
+        <label for="sort">Sort by<select id="sort"><option value="name-asc">Name (A–Z)</option><option value="name-desc">Name (Z–A)</option><option value="id-asc">Asset ID</option></select></label>
+      </div>
+      <div class="table-scroll"><table><thead><tr><th scope="col">Asset ID</th><th scope="col">Asset name</th><th scope="col">Category</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <div class="pagination"><span id="page-info" role="status" aria-live="polite">Loading inventory…</span><div><button id="previous" class="outline" type="button" disabled>Previous</button><button id="next" class="outline" type="button" disabled>Next</button></div></div>
+    </section>
+    <section class="panel controls" aria-labelledby="role-title">
+      <h2 id="role-title">Role simulation</h2><p>Try a Viewer write attempt, then switch to Editor and submit a fictional asset.</p>
+      <label for="role">Select role<select id="role"><option value="viewer">Viewer · read only</option><option value="editor">Editor · read and create</option></select></label>
+      <p id="permission" class="permission">Viewer can inspect records. Creation requests will be rejected.</p>
+      <form id="create" novalidate>
+        <h3>Create a fictional asset</h3>
+        <label for="asset-id">Asset ID<input id="asset-id" name="id" placeholder="A-13" maxlength="7" autocomplete="off"></label>
+        <label for="asset-name">Asset name<input id="asset-name" name="name" placeholder="Fictional development guide" maxlength="80" autocomplete="off"></label>
+        <label for="asset-category">Category<select id="asset-category"><option value="book">Book</option><option value="tool">Tool</option></select></label>
+        <button type="submit" class="primary">Try creating asset</button>
+      </form>
+      <p id="message" class="message" role="status" aria-live="polite">Ready. Select a role and try the example.</p>
+      <button id="reset" type="button" class="outline">Reset synthetic demo</button>
+    </section>
+  </div>
+  <section class="panel explanation" aria-labelledby="implementation-title">
+    <h2 id="implementation-title">Inspect the implementation</h2>
+    <p>The hosted demo demonstrates deterministic client-side data operations and validation. The original independent Node HTTP example is maintained separately: it demonstrates signed demo tokens, server-side role checks and API validation, and runs only on a reviewer's computer. Neither is the private COMPASS Career API.</p>
+    <div class="links"><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/docs/demo/model.js">Browser-side model</a><a href="https://github.com/robintakah/compass-engineering-portfolio/blob/main/tools/demo.test.mjs">Browser-model automated tests</a><a href="https://github.com/robintakah/compass-engineering-portfolio/tree/main/demos/backend">Independent Node API example</a><a href="https://github.com/robintakah/compass-engineering-portfolio/actions">CI verification</a></div>
+  </section>
+</main>
+<footer class="wrap footer"><a href="../index.html">Return to engineering portfolio</a><span>Independent synthetic demo · Robin Takah</span></footer>
+</body>
+</html>
