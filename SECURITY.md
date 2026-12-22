@@ -1,0 +1,2 @@
+# Security policy
+This repository is an educational and professional reference, not a hosted production service. Run the demonstration on localhost only. Its demo identity selection is not real authentication; the ephemeral keys and fictional records are never intended for a production system. Do not enter actual customer information, credentials or product information. Do not post sensitive findings publicly. Use a private contact through the linked professional profile to report concerns.

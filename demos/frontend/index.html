@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Synthetic asset explorer</title><link rel="stylesheet" href="/style.css"></head><body>
+<header><p>COMPASS Engineering Portfolio / Independent reference</p><h1>Synthetic asset explorer</h1><p>Local demonstration using fictional records. Select a demo role; no real login or real data.</p></header>
+<main><section><h2>Search and access</h2><label>Demo role <select id="role"><option>viewer</option><option>editor</option></select></label>
+<form id="search"><label>Search <input id="query" maxlength="80" placeholder="guide"></label><button>Search</button></form>
+<p id="status" role="status"></p><table><thead><tr><th scope="col">ID</th><th scope="col">Asset</th><th scope="col">Category</th></tr></thead><tbody id="items"></tbody></table></section>
+<section><h2>Add a fictional asset</h2><form id="create"><label>ID <input id="asset-id" required pattern="A-[0-9]{2,5}" placeholder="A-04"></label><label>Name <input id="asset-name" required maxlength="80" placeholder="Fictional instrument"></label><label>Category <select id="category"><option>tool</option><option>book</option></select></label><button>Create</button></form><p>Only the editor role can create assets. Changes exist in memory until restart.</p></section></main>
+<script type="module" src="/dashboard.mjs"></script></body></html>

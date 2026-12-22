@@ -1,0 +1,21 @@
+name: Public portfolio verification
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Node reference tests
+        run: node --test demos/backend/api.test.mjs demos/frontend/view.test.mjs
+      - name: Python reference tests
+        run: python3 -B -m unittest discover -s demos -p "test_*.py" -v
